@@ -2,9 +2,9 @@
  "format": "hexmarch-snapshot",
  "version": 1,
  "campaign": "kells-live-1",
- "revision": 5,
- "published": "2026-11-15T19:12:07.864Z",
- "ruleset": "e9mm",
+ "revision": 6,
+ "published": "2026-12-09T01:42:52.381Z",
+ "ruleset": "mm",
  "site": "https://ialdabaoth.github.io/MateriaMundiRPG/",
  "module": {
   "id": "kells-live-1",
@@ -13,11 +13,10 @@
   "kind": "campaign",
   "license": "LicenseRef-Private",
   "requires": {
-   "mm-core": "^0.1.0",
-   "isle-of-mists": "^0.4.15"
+   "mm-core": "^0.2.0",
+   "isle-of-mists": "^0.4.17"
   },
-  "option": "e9",
-  "created": "2026-11-15"
+  "created": "2026-12-09"
  },
  "lock": {
   "format": "hexmarch-lock/1",
@@ -25,18 +24,18 @@
   "modules": [
    {
     "id": "e9-core",
-    "version": "0.1.7",
-    "hash": "sha256:16c1359733818ac0e29f7f4f36e77476978cdc32da82cd500a10266034e49aa9"
+    "version": "0.1.29",
+    "hash": "sha256:591609c5df1ebc0adad9a13100d757c25ea4453f5a2a90241846aaa9d289694b"
    },
    {
     "id": "mm-core",
-    "version": "0.1.0",
-    "hash": "sha256:9cde66eea40685c29dfeb0abdd6d0c85fa4c222a6bdc6acef0623bfd0fce5413"
+    "version": "0.2.0",
+    "hash": "sha256:63dd3003dc87de8a1f1dd9cfa48ca566c34c817513227e4d4a2307bd6292cd7d"
    },
    {
     "id": "isle-of-mists",
-    "version": "0.4.15",
-    "hash": "sha256:546e0d2c5c22ba6871bb5ba6aa8e6422b7c05e0441a0509723e452f48bc75b4b"
+    "version": "0.4.17",
+    "hash": "sha256:25712a28114545bfef79503e43a536aa60cf2eaca483e8399fa352aae96c4d86"
    }
   ]
  },
