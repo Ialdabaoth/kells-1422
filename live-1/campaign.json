@@ -4,11 +4,11 @@
  "campaign": "kells-live-1",
  "title": "Kells Live 1",
  "read": "https://raw.githubusercontent.com/Ialdabaoth/kells-1422/main/live-1/snapshot.json",
- "post": "https://discord.com/api/webhooks/1169406163750752387/gE3JnhoAVGgwzjl1CdhVjKYuaz5keYpvAx2k7q1UregdtPqpH8Ow8whgAjCPRTmXwCwU",
+ "post": "https://discord.com/api/webhooks/1581056366070595674/A-qfocFasrGawKgPFBKNa_jiPOIpWcdCzmEwmzI0fdVFT0mlmsxlXCOQ0sX7BFskopA9",
  "ping": "<@266055440306143232>",
  "adapters": {
   "store": "github",
   "mail": "post"
  },
- "updated": "2026-12-09T01:42:52.381Z"
+ "updated": "2026-12-11T21:13:43.486Z"
 }
